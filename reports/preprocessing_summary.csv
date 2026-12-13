@@ -1,0 +1,6 @@
+stage,row_count,missing_count,duplicate_count
+Initial dirty dataset,154,24.0,4
+After removing duplicates,150,,0
+After cleaning,148,0.0,0
+Training set,118,0.0,0
+Test set,30,0.0,0
