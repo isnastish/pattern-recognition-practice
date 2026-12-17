@@ -1,0 +1,2 @@
+model,params,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc
+Logistic Regression,"penalty=l2, C=10",0.8688524590163934,0.8333333333333334,0.8928571428571429,0.8620689655172413,0.9621212121212122
