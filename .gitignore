@@ -17,6 +17,9 @@ dist/
 venv/
 env/
 
+# Editor settings
+.vscode/
+
 # Secret variables
 .env
 
