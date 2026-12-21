@@ -1,3 +1,3 @@
 # Data
-У цій папці зберігаються невеликі навчальні набори даних.
-Не дозволяється додавати конфіденційні, приватні або персональні дані.
+This folder stores small training datasets.
+Confidential, private, or personal data must not be added.

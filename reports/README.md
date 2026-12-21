@@ -1,2 +1,2 @@
 # Reports
-У цій папці зберігаються звіти, рисунки, таблиці та інші результати практичних робіт.
+This folder stores reports, figures, tables, and other results of the practical assignments.

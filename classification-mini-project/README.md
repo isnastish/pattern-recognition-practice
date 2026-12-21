@@ -1,32 +1,32 @@
-# Порівняння класичних моделей класифікації
+# Comparison of classical classification models
 
-## Постановка задачі
-За клінічними характеристиками пацієнта визначити, чи належить він до класу з наявністю ознак
-серцевого захворювання. Бінарна класифікація з навчанням за розміченими даними.
-Позитивний клас: 1 – ознаки захворювання наявні. Основна метрика: F1 позитивного класу,
-додаткова – recall.
+## Problem statement
+Using a patient's clinical characteristics, determine whether the patient belongs to the class
+with signs of heart disease. Binary classification with supervised learning on labeled data.
+Positive class: 1 – signs of disease are present. Primary metric: F1 of the positive class,
+additional metric: recall.
 
-> Результати навчального мініпроєкту не є медичним діагнозом.
+> The results of this educational mini-project are not a medical diagnosis.
 
-## Набір даних
-Heart Disease (UCI Machine Learning Repository), файл `data/heart_disease.csv`:
-303 пацієнти, 13 ознак (5 числових, 8 категоріальних), цільова змінна `target`
-(164 – клас 0, 139 – клас 1), 6 пропущених значень (`ca`, `thal`).
+## Dataset
+Heart Disease (UCI Machine Learning Repository), file `data/heart_disease.csv`:
+303 patients, 13 features (5 numeric, 8 categorical), target variable `target`
+(164 – class 0, 139 – class 1), 6 missing values (`ca`, `thal`).
 
-## Методика експерименту
-- фіксований train/test split (80/20, stratify, random_state=42);
-- підбір лише на train;
-- StratifiedKFold (5 фолдів, shuffle, random_state=42);
-- одноразове фінальне оцінювання на test.
+## Experiment protocol
+- fixed train/test split (80/20, stratify, random_state=42);
+- tuning only on train;
+- StratifiedKFold (5 folds, shuffle, random_state=42);
+- one final evaluation on test.
 
-## Підготовка даних
+## Data preparation
 - SimpleImputer;
 - StandardScaler;
 - OneHotEncoder;
 - ColumnTransformer;
 - Pipeline.
 
-## Досліджені моделі
+## Models studied
 - Logistic Regression;
 - k-NN;
 - Gaussian Naive Bayes;
@@ -34,8 +34,8 @@ Heart Disease (UCI Machine Learning Repository), файл `data/heart_disease.cs
 - QDA;
 - SVM.
 
-## Порівняння за крос-валідацією
-| Модель | Найкращі параметри | CV F1 | CV ROC AUC |
+## Cross-validation comparison
+| Model | Best parameters | CV F1 | CV ROC AUC |
 |---|---|---:|---:|
 | Logistic Regression | L2, C=10 | 0.836 | 0.900 |
 | SVM | RBF, C=10, gamma=0.01 | 0.827 | 0.897 |
@@ -44,12 +44,13 @@ Heart Disease (UCI Machine Learning Repository), файл `data/heart_disease.cs
 | QDA | reg_param=0.1 | 0.796 | 0.868 |
 | GaussianNB | – | 0.750 | 0.877 |
 
-## Фінальна модель і test-результат
-Фінальна модель – логістична регресія (L2, C=10), обрана до відкриття test за найвищим
-CV F1 (0.836), вищим recall і найменшим розкидом між фолдами.
-Одноразове оцінювання на test: Accuracy = 0.869, Precision = 0.833, Recall = 0.893,
+## Final model and test result
+The final model is logistic regression (L2, C=10), selected before opening the test set for the highest
+CV F1 (0.836), higher recall, and the smallest spread across folds.
+One-time evaluation on test: Accuracy = 0.869, Precision = 0.833, Recall = 0.893,
 F1 = 0.862, ROC AUC = 0.962.
-Збережений Pipeline: `models/best_classifier.joblib`.
+Saved Pipeline: `models/best_classifier.joblib`.
 
-## Запуск
-Відкрити Notebook `notebooks/PR04_Yevtushenko_O.ipynb` у Google Colab і послідовно виконати всі комірки.
+## How to run
+Open Notebook `notebooks/PR04_Yevtushenko_O.ipynb` and run all cells in order.
+The notebook works in Google Colab and locally.

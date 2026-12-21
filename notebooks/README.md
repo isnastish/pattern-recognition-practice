@@ -1,2 +1,2 @@
 # Notebooks
-У цій папці зберігаються практичні роботи у форматі Jupyter Notebook.
+This folder stores practical assignments in Jupyter Notebook format.
