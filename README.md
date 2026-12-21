@@ -1,102 +1,102 @@
-# Практичні роботи з розпізнавання образів
+# Pattern recognition practical assignments
 
-Репозиторій містить результати практичних робіт з дисципліни
-«Розпізнавання образів та класичне машинне навчання».
+This repository contains the results of practical assignments for the course
+"Pattern Recognition and Classical Machine Learning".
 
-## Автор
-- Студент: Євтушенко О.В.
-- Група: ІНЗ-41с
-- Заклад освіти: Сумський державний університет
+## Author
+- Student: Yevtushenko O.V.
+- Group: INZ-41s
+- Institution: Sumy State University
 
-## Структура репозиторію
-- `notebooks/` – Google Colab і Jupyter Notebook;
-- `data/` – навчальні набори даних;
-- `models/` – навчені моделі;
-- `reports/` – звіти та додаткові матеріали;
-- `README.md` – опис проєкту;
-- `.gitignore` – перелік файлів, які не додаються до Git.
+## Repository structure
+- `notebooks/` – Google Colab and Jupyter Notebook files;
+- `data/` – training datasets;
+- `models/` – trained models;
+- `reports/` – reports and additional materials;
+- `README.md` – project description;
+- `.gitignore` – list of files that are not added to Git.
 
-## Практичні роботи
-1. Google Colab, GitHub і перше знайомство з даними.
-2. Дослідницький аналіз і підготовка даних.
-3. Перша модель і базове оцінювання якості.
-4. Мініпроєкт «Порівняння класичних моделей класифікації» (практичні роботи 7–10) – папка `classification-mini-project/`.
-5. Кластерний аналіз рукописних цифр (практична робота 11).
+## Practical assignments
+1. Google Colab, GitHub, and a first look at the data.
+2. Exploratory analysis and data preparation.
+3. First model and basic quality evaluation.
+4. Mini-project "Comparison of classical classification models" (practical assignments 7–10) – folder `classification-mini-project/`.
+5. Cluster analysis of handwritten digits (practical assignment 11).
 
-## Практична робота 1
-**Тема:** Google Colab, GitHub і перше знайомство з даними.
+## Practical assignment 1
+**Topic:** Google Colab, GitHub, and a first look at the data.
 
-У роботі використано набір даних Iris. Виконано:
-- створення структури ML-проєкту;
-- підключення Google Drive;
-- завантаження та збереження набору даних;
-- дослідження структури таблиці;
-- отримання описової статистики;
-- побудову розподілів ознак;
-- формулювання задачі багатокласової класифікації.
+The Iris dataset was used. The work included:
+- creating the ML project structure;
+- connecting Google Drive;
+- loading and saving the dataset;
+- exploring the table structure;
+- obtaining descriptive statistics;
+- plotting feature distributions;
+- formulating a multiclass classification task.
 
-[Відкрити Notebook](notebooks/PR01_Yevtushenko_O.ipynb)
+[Open Notebook](notebooks/PR01_Yevtushenko_O.ipynb)
 
-## Практична робота 2
-**Тема:** Дослідницький аналіз і підготовка даних.
+## Practical assignment 2
+**Topic:** Exploratory analysis and data preparation.
 
-У роботі виконано:
-- створення навчального набору з контрольованими проблемами;
-- аналіз пропущених значень;
-- пошук і видалення дублікатів;
-- виправлення типів даних;
-- стандартизацію категорій;
-- виявлення аномальних значень;
-- заповнення пропусків;
-- побудову розподілів і матриці кореляцій;
-- one-hot-кодування категоріальної ознаки;
-- кодування цільової змінної;
-- формування навчальної й тестової вибірок;
-- перевірку розподілу класів;
-- збереження підготовлених даних.
+The work included:
+- creating a training dataset with controlled problems;
+- analyzing missing values;
+- finding and removing duplicates;
+- correcting data types;
+- standardizing categories;
+- detecting anomalous values;
+- filling missing values;
+- plotting distributions and a correlation matrix;
+- one-hot encoding of a categorical feature;
+- encoding the target variable;
+- creating training and test sets;
+- checking class distribution;
+- saving the prepared data.
 
-[Відкрити Notebook](notebooks/PR02_Yevtushenko_O.ipynb)
+[Open Notebook](notebooks/PR02_Yevtushenko_O.ipynb)
 
-## Практична робота 3
-**Тема:** Перша модель і базове оцінювання якості.
+## Practical assignment 3
+**Topic:** First model and basic quality evaluation.
 
-У роботі виконано:
-- формування навчальної й тестової вибірок;
-- побудову DummyClassifier;
-- побудову дерева рішень;
-- отримання прогнозів;
-- розрахунок accuracy, precision, recall і F1-міри;
-- порівняння результатів на train і test;
-- побудову матриці помилок;
-- аналіз помилкових прогнозів;
-- збереження навченої моделі.
+The work included:
+- creating training and test sets;
+- building a DummyClassifier;
+- building a decision tree;
+- obtaining predictions;
+- calculating accuracy, precision, recall, and F1-score;
+- comparing train and test results;
+- plotting a confusion matrix;
+- analyzing incorrect predictions;
+- saving the trained model.
 
-### Основні результати
-| Модель | Accuracy test | F1-macro test |
+### Main results
+| Model | Accuracy test | F1-macro test |
 |---|---:|---:|
 | DummyClassifier | 0.333 | 0.167 |
 | DecisionTree | 0.933 | 0.933 |
 
-[Відкрити Notebook](notebooks/PR03_Yevtushenko_O.ipynb)
+[Open Notebook](notebooks/PR03_Yevtushenko_O.ipynb)
 
-## Практична робота 11
-**Тема:** Кластерний аналіз: чи може комп'ютер сам розсортувати рукописні цифри?
+## Practical assignment 11
+**Topic:** Cluster analysis: can a computer sort handwritten digits on its own?
 
-У роботі виконано:
-- подання картинок як таблиці чисел і вимірювання схожості;
-- кластеризацію KMeans і вибір кількості кластерів;
-- ієрархічну кластеризацію та порівняння способів об'єднання;
-- пошук груп і незвичних об'єктів методом DBSCAN на карті t-SNE;
-- оцінювання збігу кластерів із цифрами (ARI) та економії ручної розмітки;
-- індивідуальне завдання, варіант 1: чи потрібна стандартизація.
+The work included:
+- representing images as tables of numbers and measuring similarity;
+- KMeans clustering and choosing the number of clusters;
+- hierarchical clustering and comparing linkage methods;
+- searching for groups and unusual objects with DBSCAN on a t-SNE map;
+- evaluating cluster agreement with digits (ARI) and the savings in manual labeling;
+- individual task, variant 1: is standardization needed?
 
-### Основні результати
-| Спосіб | ARI |
+### Main results
+| Method | ARI |
 |---|---:|
-| KMeans, пікселі | 0.669 |
-| KMeans, після StandardScaler | 0.478 |
-| Ward, пікселі | 0.794 |
-| KMeans, карта t-SNE | 0.889 |
-| DBSCAN, карта t-SNE (eps = 2.5) | 0.888 |
+| KMeans, pixels | 0.669 |
+| KMeans, after StandardScaler | 0.478 |
+| Ward, pixels | 0.794 |
+| KMeans, t-SNE map | 0.889 |
+| DBSCAN, t-SNE map (eps = 2.5) | 0.888 |
 
-[Відкрити Notebook](notebooks/PR11_Yevtushenko_O.ipynb)
+[Open Notebook](notebooks/PR11_Yevtushenko_O.ipynb)
